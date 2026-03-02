@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 34 38% 91%; /* #F4EBDD */
+    --foreground: 22 8% 17%; /* #2E2A27 */
+
+    --card: 32 38% 83%; /* #E6D5C3 */
+    --card-foreground: 22 8% 17%;
+
+    --popover: 34 38% 91%;
+    --popover-foreground: 22 8% 17%;
+
+    --primary: 25 64% 47%; /* #C46A2B */
+    --primary-foreground: 34 38% 91%;
+
+    --secondary: 43 80% 46%; /* #D4A017 */
+    --secondary-foreground: 22 8% 17%;
+
+    --muted: 32 38% 83%;
+    --muted-foreground: 22 8% 25%;
+
+    --accent: 76 31% 36%; /* #6B7A40 */
+    --accent-foreground: 34 38% 91%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 32 38% 75%;
+    --input: 32 38% 75%;
+    --ring: 25 64% 47%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body,
+  html {
+    @apply bg-background text-foreground tracking-wide font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif text-foreground;
+  }
+  button {
+    @apply tracking-wider uppercase;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+  .flip-wrapper:hover .flip-inner {
+    transform: rotateY(180deg);
+  }
+}
